@@ -1,0 +1,53 @@
+{
+  "code": "LGH-P2",
+  "size": { "width": 1080, "height": 1350 },
+  "slides": [
+    {
+      "id": "01",
+      "layout": "top-center",
+      "logo": "hero",
+      "swipe": true,
+      "headline": "Your Patio Shouldn't Close in December",
+      "rule": true,
+      "subtext": "4 design choices for DFW cold snaps",
+      "subWeight": 600
+    },
+    {
+      "id": "02",
+      "layout": "bottom-left",
+      "numeral": "1.",
+      "headline": "Solid, Insulated Roof Overhead",
+      "subtext": "Open slats let warmth out and drizzle in. Foam-core panels help hold warmth under the roof."
+    },
+    {
+      "id": "03",
+      "layout": "top-left",
+      "numeral": "2.",
+      "headline": "Block the North Wind",
+      "subtext": "Stop the wind first, then add heat. Enclosure walls or glass on the windy side do the heavy lifting."
+    },
+    {
+      "id": "04",
+      "layout": "top-center",
+      "numeral": "3.",
+      "headline": "Build In the Heat",
+      "subtext": "A fire pit on the hardscape gives everyone a reason to stay outside."
+    },
+    {
+      "id": "05",
+      "layout": "bottom-left",
+      "numeral": "4.",
+      "headline": "Light It for Early Sunsets",
+      "subtext": "Plan lights and outlets in the design, not after the build."
+    },
+    {
+      "id": "06",
+      "layout": "cta",
+      "logo": "hero",
+      "headline": "Free Winter Patio Design Consult",
+      "subtextHtml": "DM <span class=\"gold\">WINTER</span> or visit<br>longhorntx.com/patio-insulated-covers",
+      "footer": "Dallas-Fort Worth",
+      "subWeight": 600
+    }
+  ]
+}
